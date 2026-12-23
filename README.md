@@ -150,9 +150,4 @@ Potential future directions include:
 
 This project is intended for academic research and experimentation in computational pathology. It is not a clinically validated diagnostic system and must not be used for medical diagnosis or treatment decisions.
 
-## Citation
-
-If referencing this research, please cite the associated research paper:
-
-*Explainable and Generalizable AI Framework for Colorectal Histopathology Classification.*
 
