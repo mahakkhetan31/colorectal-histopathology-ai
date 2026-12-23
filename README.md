@@ -142,8 +142,8 @@ Potential future directions include:
 
 ## Research Contributors
 
-- **Mahak Khetan** – VIT Chennai
-- **Thirunamala Srinidhi** – VIT Chennai
+- **Mahak Khetan** – Student, VIT Chennai
+- **Thirunamala Srinidhi** – Student, VIT Chennai
 - **Shaik Ahmadsaidulu** – Faculty, VIT Chennai
 
 ## Disclaimer
