@@ -154,9 +154,8 @@ Current manuscript: Draft Version 4 (Work in Progress)
 
 The manuscript is currently under development and may undergo further revisions, refinements, and experimental updates before its final submission or publication.
 
-📄 View Research Paper – Draft v4 (PDF)
+View Research Paper – Draft v4 (PDF)
 
-Please note: This is a preliminary research draft and should not be treated as a final published version.
 
 ## Disclaimer
 
