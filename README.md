@@ -146,6 +146,18 @@ Potential future directions include:
 - **Thirunamala Srinidhi** – Student, VIT Chennai
 - **Shaik Ahmadsaidulu** – Faculty, VIT Chennai
 
+## Research Paper
+
+The research methodology, experimental evaluation, architectural design, and findings are documented in the accompanying research manuscript.
+
+Current manuscript: Draft Version 4 (Work in Progress)
+
+The manuscript is currently under development and may undergo further revisions, refinements, and experimental updates before its final submission or publication.
+
+📄 View Research Paper – Draft v4 (PDF)
+
+Please note: This is a preliminary research draft and should not be treated as a final published version.
+
 ## Disclaimer
 
 This project is intended for academic research and experimentation in computational pathology. It is not a clinically validated diagnostic system and must not be used for medical diagnosis or treatment decisions.
